@@ -3,7 +3,7 @@ module github.com/fr12k/cloudsql-exporter
 go 1.26.0
 
 require (
-	cloud.google.com/go/iam v1.15.1
+	cloud.google.com/go/iam v1.16.0
 	cloud.google.com/go/secretmanager v1.25.0
 	github.com/jackc/pgx/v5 v5.13.0
 	github.com/spf13/cobra v1.10.2
@@ -63,7 +63,7 @@ require (
 	cloud.google.com/go/compute/metadata v0.10.0 // indirect
 	cloud.google.com/go/storage v1.72.0
 	github.com/buildpeak/sqltestutil v1.0.8
-	github.com/dusted-go/logging v1.3.0
+	github.com/dusted-go/logging v1.3.1
 	github.com/felixge/httpsnoop v1.1.0 // indirect
 	github.com/go-logr/logr v1.4.4 // indirect
 	github.com/go-logr/stdr v1.2.2 // indirect
