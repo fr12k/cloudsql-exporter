@@ -63,7 +63,7 @@ require (
 	cloud.google.com/go/compute/metadata v0.10.0 // indirect
 	cloud.google.com/go/storage v1.71.1
 	github.com/buildpeak/sqltestutil v1.0.8
-	github.com/dusted-go/logging v1.3.0
+	github.com/dusted-go/logging v1.3.1
 	github.com/felixge/httpsnoop v1.1.0 // indirect
 	github.com/go-logr/logr v1.4.4 // indirect
 	github.com/go-logr/stdr v1.2.2 // indirect
