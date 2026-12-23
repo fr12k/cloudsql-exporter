@@ -3,7 +3,7 @@ module github.com/fr12k/cloudsql-exporter
 go 1.26.0
 
 require (
-	cloud.google.com/go/iam v1.15.1
+	cloud.google.com/go/iam v1.16.0
 	cloud.google.com/go/secretmanager v1.25.0
 	github.com/jackc/pgx/v5 v5.13.0
 	github.com/spf13/cobra v1.10.2
@@ -55,7 +55,7 @@ require (
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/time v0.16.0 // indirect
 	google.golang.org/genproto v0.0.0-20261201194521-28d205f37f71 // indirect
-	google.golang.org/genproto/googleapis/api v0.0.0-20261201194521-28d205f37f71 // indirect
+	google.golang.org/genproto/googleapis/api v0.0.0-20261208174415-ec42e8b014cb // indirect
 )
 
 require (
